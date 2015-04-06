@@ -11,5 +11,6 @@
  3.) 
 
 ## skill set 
-
+ 1.) Design Stuff
+ 2.) Programming 
 ## experience 
