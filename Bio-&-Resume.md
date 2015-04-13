@@ -14,3 +14,4 @@ taylor.sutton@eagles.ewu.edu
  1.) Indesign,.Illustrator, Photoshop
  2.) Programming: Ruby, C and beginning with HTML and CSS 
 ## experience 
+I have worked 
