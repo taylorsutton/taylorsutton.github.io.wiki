@@ -4,7 +4,7 @@
 
 [Chrono Trigger Retells The Bible?](https://www.youtube.com/watch?v=x-Sp62q2FAY)
 
-[Japanese-style room Illustration by comic studio]https://www.youtube.com/watch?v=nhRwmFwk2eY
+[Japanese-style room Illustration by comic studio](https://www.youtube.com/watch?v=nhRwmFwk2eY)
 
 [CubeBrush Bloom](https://www.youtube.com/watch?v=Lo3tv3s5-4s)
 
