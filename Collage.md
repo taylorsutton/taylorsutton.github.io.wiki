@@ -2,8 +2,13 @@
 
 [Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+[Chrono Trigger Retells The Bible?](https://www.youtube.com/watch?v=x-Sp62q2FAY)
 
+[和室の作業工程　Japanese-style room Illustration by comic studio]https://www.youtube.com/watch?v=nhRwmFwk2eY
+
+[CubeBrush Bloom](https://www.youtube.com/watch?v=Lo3tv3s5-4s)
+
+[Game Theory: Is Link Dead?](https://www.youtube.com/watch?v=7S1SVkysIRw)
 ## Audio
 
 <iframe width="100%" height="166" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/201081338&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false"></iframe>
