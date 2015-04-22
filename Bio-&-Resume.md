@@ -1,5 +1,5 @@
 # Bio
- My name is Taylor Sutton. I am a student of Visual Communication Design at Eastern Washington University. I originally studied Electrical Engineering and photovoltaics at Washington State University before changing my career choice in 2012. Since then I have started a Youtube Channel, programmed a few small games with my friends and have revived my love of illustration and comics. I hope to graduate fall of 2016. 
+ My name is Taylor Sutton. I am a student of Visual Communication Design at Eastern Washington University. I originally studied Electrical Electrical Engineering and photovoltaics at Washington State University, Pullman before changing my career choice in 2012. After an internship, I didn't feel like engineering incorporated my appreciations for the visual arts. Since then I have created a Youtube Channel, programmed a few small games using Ruby, and have revived my love of illustration and comics. I hope to graduate fall of 2016, and pursue a career in Graphics Design or professional illustration. I am excited to see how HTML, CSS and webdesign can improve our methods of professional communication.   
 
 # My Resume
 
